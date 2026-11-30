@@ -691,5 +691,89 @@
 		],
 		"archetype": "sun",
 		"hard": "chomp-z-raichu"
+	},
+	"2026-12-08": {
+		"ids": [
+			"squawkabilly",
+			"venusaur-mega",
+			"morpeko",
+			"espeon",
+			"arcanine",
+			"azumarill"
+		],
+		"archetype": "tw",
+		"hard": "tyranitar-sand"
+	},
+	"2026-12-09": {
+		"ids": [
+			"pawmot",
+			"aerodactyl",
+			"hydreigon",
+			"passimian",
+			"gholdengo",
+			"milotic"
+		],
+		"archetype": "balance",
+		"hard": "blastoise-rillaboom"
+	},
+	"2026-12-10": {
+		"ids": [
+			"aerodactyl-mega",
+			"mabosstiff",
+			"primarina",
+			"klefki",
+			"pawmot",
+			"espeon"
+		],
+		"archetype": "tw",
+		"hard": "tyranitar-sand"
+	},
+	"2026-12-11": {
+		"ids": [
+			"torkoal",
+			"roserade",
+			"heliolisk",
+			"sableye",
+			"staraptor",
+			"clefable"
+		],
+		"archetype": "sun",
+		"hard": "swampert-rain"
+	},
+	"2026-12-12": {
+		"ids": [
+			"victreebel-mega",
+			"alcremie",
+			"noivern",
+			"meowstic-m",
+			"raichu-alola",
+			"kleavor"
+		],
+		"archetype": "balance",
+		"hard": "dragonite-balance"
+	},
+	"2026-12-13": {
+		"ids": [
+			"politoed",
+			"floette-mega",
+			"milotic",
+			"castform",
+			"arcanine",
+			"gengar"
+		],
+		"archetype": "rain",
+		"hard": "tyranitar-sand"
+	},
+	"2026-12-14": {
+		"ids": [
+			"trevenant",
+			"eelektross-mega",
+			"mr-rime",
+			"aurorus",
+			"tauros-paldea-blaze",
+			"clawitzer"
+		],
+		"archetype": "tr",
+		"hard": "lucario-z"
 	}
 }
