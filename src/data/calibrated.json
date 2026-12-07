@@ -775,5 +775,91 @@
 		],
 		"archetype": "tr",
 		"hard": "lucario-z"
+	},
+	"2026-12-15": {
+		"ids": [
+			"tyranitar",
+			"sceptile-mega",
+			"steelix-mega",
+			"excadrill",
+			"sinistcha",
+			"noivern"
+		],
+		"archetype": "sand",
+		"hard": "blastoise-rillaboom",
+		"hardRelaxed": true
+	},
+	"2026-12-16": {
+		"ids": [
+			"abomasnow-mega",
+			"glaceon",
+			"beartic",
+			"tauros-paldea-aqua",
+			"manectric",
+			"polteageist"
+		],
+		"archetype": "snow",
+		"hard": "psyspam"
+	},
+	"2026-12-17": {
+		"ids": [
+			"glalie-mega",
+			"overqwil",
+			"vivillon",
+			"florges",
+			"polteageist",
+			"heliolisk"
+		],
+		"archetype": "balance",
+		"hard": "salamence-tailwind",
+		"hardRelaxed": true
+	},
+	"2026-12-18": {
+		"ids": [
+			"gyarados-mega",
+			"barbaracle-mega",
+			"froslass",
+			"vivillon",
+			"annihilape",
+			"rillaboom"
+		],
+		"archetype": "balance",
+		"hard": "floette-fairy"
+	},
+	"2026-12-19": {
+		"ids": [
+			"charizard-mega-y",
+			"heliolisk",
+			"venusaur",
+			"sableye",
+			"dedenne",
+			"barbaracle"
+		],
+		"archetype": "sun",
+		"hard": "lucario-z"
+	},
+	"2026-12-20": {
+		"ids": [
+			"skarmory-mega",
+			"tauros-paldea-blaze",
+			"heliolisk",
+			"talonflame",
+			"sableye",
+			"espathra"
+		],
+		"archetype": "tw",
+		"hard": "lucario-z"
+	},
+	"2026-12-21": {
+		"ids": [
+			"aerodactyl-mega",
+			"alcremie",
+			"hydreigon",
+			"tauros-paldea-blaze",
+			"ceruledge",
+			"espeon"
+		],
+		"archetype": "tw",
+		"hard": "zard-y-sun"
 	}
 }
