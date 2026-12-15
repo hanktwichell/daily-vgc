@@ -861,5 +861,103 @@
 		],
 		"archetype": "tw",
 		"hard": "zard-y-sun"
+	},
+	"2026-12-22": {
+		"ids": [
+			"ninetales",
+			"roserade",
+			"tauros-paldea-blaze",
+			"emolga",
+			"zoroark-hisui",
+			"scizor"
+		],
+		"archetype": "sun",
+		"hard": "gengar-trap",
+		"hardRelaxed": true
+	},
+	"2026-12-23": {
+		"ids": [
+			"slowking-galar",
+			"golurk-mega",
+			"torterra",
+			"gyarados",
+			"glaceon",
+			"aurorus"
+		],
+		"archetype": "tr",
+		"hard": "camerupt-tr"
+	},
+	"2026-12-24": {
+		"ids": [
+			"runerigus",
+			"victreebel-mega",
+			"bellibolt",
+			"snorlax",
+			"alcremie",
+			"glaceon"
+		],
+		"archetype": "tr",
+		"hard": "swampert-rain"
+	},
+	"2026-12-25": {
+		"ids": [
+			"abomasnow-mega",
+			"beartic",
+			"baxcalibur",
+			"alcremie",
+			"gengar",
+			"squawkabilly"
+		],
+		"archetype": "snow",
+		"hard": "zard-y-sun"
+	},
+	"2026-12-26": {
+		"ids": [
+			"farigiraf",
+			"steelix-mega",
+			"sinistcha",
+			"runerigus",
+			"tauros-paldea-aqua",
+			"aromatisse"
+		],
+		"archetype": "tr",
+		"hard": "hatterene-tr"
+	},
+	"2026-12-27": {
+		"ids": [
+			"arcanine",
+			"emolga",
+			"hydreigon",
+			"sandaconda",
+			"espeon",
+			"archaludon"
+		],
+		"archetype": "balance",
+		"hard": "zard-y-sun"
+	},
+	"2026-12-28": {
+		"ids": [
+			"staraptor",
+			"kommo-o",
+			"polteageist",
+			"scrafty",
+			"toxtricity",
+			"azumarill"
+		],
+		"archetype": "tw",
+		"hard": "psyspam",
+		"hardRelaxed": true
+	},
+	"2026-12-29": {
+		"ids": [
+			"cofagrigus",
+			"ampharos-mega",
+			"mamoswine",
+			"alcremie",
+			"reuniclus",
+			"machamp"
+		],
+		"archetype": "tr",
+		"hard": "tyranitar-sand"
 	}
 }
