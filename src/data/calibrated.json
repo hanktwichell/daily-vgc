@@ -959,5 +959,78 @@
 		],
 		"archetype": "tr",
 		"hard": "tyranitar-sand"
+	},
+	"2026-12-30": {
+		"ids": [
+			"staraptor",
+			"clefable",
+			"kommo-o",
+			"froslass",
+			"talonflame",
+			"furfrou"
+		],
+		"archetype": "tw",
+		"hard": "camerupt-tr"
+	},
+	"2026-12-31": {
+		"ids": [
+			"musharna",
+			"crabominable-mega",
+			"chandelure",
+			"mabosstiff",
+			"mudsdale",
+			"bellibolt"
+		],
+		"archetype": "tr",
+		"hard": "lucario-z"
+	},
+	"2027-01-01": {
+		"ids": [
+			"aerodactyl",
+			"scrafty-mega",
+			"sceptile-mega",
+			"heliolisk",
+			"espathra",
+			"salazzle"
+		],
+		"archetype": "tw",
+		"hard": "salamence-sand"
+	},
+	"2027-01-02": {
+		"ids": [
+			"staraptor",
+			"victreebel-mega",
+			"samurott-hisui",
+			"lycanroc-dusk",
+			"sylveon",
+			"skeledirge"
+		],
+		"archetype": "tw",
+		"hard": "gengar-trap"
+	},
+	"2027-01-03": {
+		"ids": [
+			"pelipper",
+			"alcremie",
+			"toxicroak",
+			"umbreon",
+			"talonflame",
+			"manectric"
+		],
+		"archetype": "tw",
+		"hard": "psyspam",
+		"hardRelaxed": true
+	},
+	"2027-01-04": {
+		"ids": [
+			"pelipper",
+			"chesnaught-mega",
+			"barbaracle",
+			"tauros-paldea-aqua",
+			"arcanine",
+			"slurpuff"
+		],
+		"archetype": "rain",
+		"hard": "kangaskhan-fakeout"
 	}
 }
