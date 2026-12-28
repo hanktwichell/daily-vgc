@@ -1032,5 +1032,93 @@
 		],
 		"archetype": "rain",
 		"hard": "kangaskhan-fakeout"
+	},
+	"2027-01-05": {
+		"ids": [
+			"staraptor",
+			"roserade",
+			"palafin",
+			"archaludon",
+			"annihilape",
+			"kleavor"
+		],
+		"archetype": "tw",
+		"hard": "blastoise-rillaboom",
+		"hardRelaxed": true
+	},
+	"2027-01-06": {
+		"ids": [
+			"pidgeot-mega",
+			"krookodile",
+			"perrserker",
+			"zoroark-hisui",
+			"espeon",
+			"toxtricity"
+		],
+		"archetype": "tw",
+		"hard": "zard-y-sun"
+	},
+	"2027-01-07": {
+		"ids": [
+			"floette-mega",
+			"krookodile",
+			"vivillon",
+			"espathra",
+			"pawmot",
+			"zoroark-hisui"
+		],
+		"archetype": "balance",
+		"hard": "gengar-trap"
+	},
+	"2027-01-08": {
+		"ids": [
+			"sableye-mega",
+			"raichu-alola",
+			"gengar",
+			"azumarill",
+			"sirfetchd",
+			"snorlax"
+		],
+		"archetype": "balance",
+		"hard": "floette-fairy",
+		"hardRelaxed": true
+	},
+	"2027-01-09": {
+		"ids": [
+			"pelipper",
+			"tauros-paldea-aqua",
+			"golisopod",
+			"archaludon",
+			"passimian",
+			"indeedee-f"
+		],
+		"archetype": "rain",
+		"hard": "zard-y-sun",
+		"hardRelaxed": true
+	},
+	"2027-01-10": {
+		"ids": [
+			"sandaconda",
+			"excadrill",
+			"tauros-paldea-aqua",
+			"manectric",
+			"tsareena",
+			"meowstic-m"
+		],
+		"archetype": "sand",
+		"hard": "hatterene-tr",
+		"hardRelaxed": true
+	},
+	"2027-01-11": {
+		"ids": [
+			"gourgeist-super",
+			"bellibolt",
+			"appletun",
+			"incineroar",
+			"goodra-hisui",
+			"musharna"
+		],
+		"archetype": "tr",
+		"hard": "kangaskhan-fakeout"
 	}
 }
